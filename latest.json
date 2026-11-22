@@ -1,16 +1,16 @@
 {
   "version": "1.0.1",
-  "notes": "feat(settings): show the app version in the settings footer\n\"Fanout {version}\" next to the auto-save note, so the version is visible\nwithout scrolling to the Updates group; hidden while loading or when\nget_app_info fails (plan 0076).",
-  "pub_date": "2026-11-22T08:09:54.999Z",
+  "notes": "Merge branch 'feat/plans-0080-0083'",
+  "pub_date": "2026-11-22T13:18:11.418Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNU5SNHRtMERySDVrc1JDUlVjTVB4Z3VHNUJvZFQ2YjZhUGVwWElJNHhkZVlHbHo5VUl6SnorUWpLYnRpbGFlR0NWYWd1YzRUTjBtWWdBYWZ6ZERpL1JBYVo1NXFhaUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzM0OTkyCWZpbGU6RmFub3V0XzEuMC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMQpuTmdUeU10NThNeUFwOE9YM2VoVkdUcjgraGdUclZyS2pKTU1vTTFmZ0toVk85N0pQSHJVWnlYdVlIeTNSTVgzdjN0aW9zRDZiR01iMWNUSE5EZmlDdz09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNU5SNHRtMERySDlKbEVId3JwSDhJc0hMb1E5K2c5blZaRGo3YnlrMlNEY2x4am5CMm5neDhLeFIzZitvQTltYVlTNHJUTUM5VEZlWi91SVYzeWNGRmtncCtUblhWblFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzUzNDg4CWZpbGU6RmFub3V0XzEuMC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMQp1MU9mbU4yWTQ2WlFnOUtwYi92QU1Hb3ZTL1ZRd01ZSkNoaGxSSldveDM1VjUxQWs0Z2hocWRhdTFNQnFjQ1ZXM01iNVFpY3VEUTUzbG13WEE1YStEdz09Cg==",
       "url": "https://github.com/ByteTCore/fanout/releases/download/1.0.1/Fanout_1.0.1_x64-setup.exe"
     }
   },
-  "mandatory": false,
+  "mandatory": true,
   "notesI18n": {
-    "vi": "feat(settings): show the app version in the settings footer\n\"Fanout {version}\" next to the auto-save note, so the version is visible\nwithout scrolling to the Updates group; hidden while loading or when\nget_app_info fails (plan 0076).",
-    "en": "feat(settings): show the app version in the settings footer\n\"Fanout {version}\" next to the auto-save note, so the version is visible\nwithout scrolling to the Updates group; hidden while loading or when\nget_app_info fails (plan 0076)."
+    "vi": "Merge branch 'feat/plans-0080-0083'",
+    "en": "Merge branch 'feat/plans-0080-0083'"
   }
 }
